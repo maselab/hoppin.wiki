@@ -1,1 +1,1 @@
-Welcome to the hoppin wiki!
+ここの Wiki にプロコンに関するアイデアから，具体的な実装案までをまとめていきましょう。
